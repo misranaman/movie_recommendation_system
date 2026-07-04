@@ -6,10 +6,10 @@ from streamlit import button
 
 st.title("Movie Recommendation System")
 
-with open("02_natural_lang_processing/02_movie_recommend_streamlit/movies.pickle", "rb") as m:
+with open("movies.pickle", "rb") as m:
     movies = pickle.load(m)
 
-similarities = joblib.load("02_natural_lang_processing/02_movie_recommend_streamlit/similarity.joblib")
+similarities = joblib.load("similarity.joblib")
 
 
 def recommend(movie_name):
